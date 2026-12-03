@@ -1,0 +1,11 @@
+studentData = []
+while True:
+name = input("Enter student name: ")
+if name == "exit":
+break
+grade = input("Enter student grade: ")
+student = [name, grade]
+studentData.append(student)
+print("Output Results:")
+for student in studentData:
+print (student[0]+ "-" + "Grade: " + student [1])
